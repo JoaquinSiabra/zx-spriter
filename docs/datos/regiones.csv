@@ -1,0 +1,68 @@
+juego,conjunto,tipo,inicio,fin
+Monty on the Run,Banco de sprites,Sprites,24576,33791
+Monty on the Run,Tiles de habitación,Tiles,56320,57271
+Monty on the Run,Fuente,Fuente,47784,48551
+Monty on the Run,Freedom Kit,Iconos,37848,38551
+Monty on the Run,Animación de la intro,Animación,40567,41334
+Monty on the Run,Glifo del marcador,Iconos,62701,62708
+Jack the Nipper,Banco de 16 px,Sprites,57344,60479
+Jack the Nipper,Banco de 24 px,Sprites,60480,65255
+Jack the Nipper,Tiles de habitación,Tiles,29952,31999
+Jack the Nipper,Pantalla de carga,Pantalla de carga,16384,23295
+Green Beret,Sprite 0 (gráfico),Sprites,34816,35199
+Green Beret,Sprite 0 (máscara),Sprites,35200,35583
+Green Beret,Sprite 1 (gráfico),Sprites,35584,35967
+Green Beret,Sprite 1 (máscara),Sprites,35968,36351
+Green Beret,Sprite 2 (gráfico),Sprites,36352,36735
+Green Beret,Sprite 2 (máscara),Sprites,36736,37119
+Green Beret,Sprite 3 (gráfico),Sprites,37120,37503
+Green Beret,Sprite 3 (máscara),Sprites,37504,37887
+Green Beret,Sprite 4 (gráfico),Sprites,37888,38271
+Green Beret,Sprite 4 (máscara),Sprites,38272,38655
+Green Beret,Sprite 5 (gráfico),Sprites,38656,38751
+Green Beret,Sprite 5 (máscara),Sprites,38752,38847
+Green Beret,Sprite 6 (gráfico),Sprites,38848,38943
+Green Beret,Sprite 6 (máscara),Sprites,38944,39039
+Green Beret,Sprite 7 (gráfico),Sprites,39040,39087
+Green Beret,Sprite 7 (máscara),Sprites,39088,39135
+Green Beret,Sprite 8 (gráfico),Sprites,39136,39183
+Green Beret,Sprite 8 (máscara),Sprites,39184,39231
+Green Beret,Sprite 9 (gráfico),Sprites,39424,39807
+Green Beret,Sprite 9 (máscara),Sprites,39808,40191
+Green Beret,Sprite 10 (gráfico),Sprites,40192,40575
+Green Beret,Sprite 10 (máscara),Sprites,40576,40959
+Green Beret,Sprite 11 (gráfico),Sprites,56322,56705
+Green Beret,Sprite 11 (máscara),Sprites,56706,57089
+Green Beret,Sprite 12 (gráfico),Sprites,57090,57473
+Green Beret,Sprite 12 (máscara),Sprites,57474,57857
+Green Beret,Sprite 13 (gráfico),Sprites,54786,55169
+Green Beret,Sprite 13 (máscara),Sprites,55170,55553
+Green Beret,Sprite 14 (gráfico),Sprites,55554,55937
+Green Beret,Sprite 14 (máscara),Sprites,55938,56321
+Green Beret,Sprite 15 (gráfico),Sprites,52564,52691
+Green Beret,Sprite 15 (máscara),Sprites,52692,52819
+Green Beret,Sprite 16 (gráfico),Sprites,52820,52947
+Green Beret,Sprite 16 (máscara),Sprites,52948,53075
+Green Beret,Sprite 17 (gráfico),Sprites,60354,60737
+Green Beret,Sprite 17 (máscara),Sprites,60738,61121
+Green Beret,Sprite 18 (gráfico),Sprites,59586,59969
+Green Beret,Sprite 18 (máscara),Sprites,59970,60353
+Green Beret,Sprite 19 (gráfico),Sprites,61122,61505
+Green Beret,Sprite 19 (máscara),Sprites,61506,61889
+Green Beret,Sprite 20 (gráfico),Sprites,63426,63521
+Green Beret,Sprite 20 (máscara),Sprites,63522,63617
+Green Beret,Sprite 21 (gráfico),Sprites,39232,39279
+Green Beret,Sprite 21 (máscara),Sprites,39280,39327
+Green Beret,Sprite 22 (gráfico),Sprites,39328,39375
+Green Beret,Sprite 22 (máscara),Sprites,39376,39423
+Green Beret,Sprite 23 (gráfico),Sprites,61890,62273
+Green Beret,Sprite 23 (máscara),Sprites,62274,62657
+Green Beret,Sprite 24 (gráfico),Sprites,63810,64065
+Green Beret,Sprite 24 (máscara),Sprites,64066,64321
+Green Beret,Sprite 25 (gráfico),Sprites,64322,64577
+Green Beret,Sprite 25 (máscara),Sprites,64578,64833
+Green Beret,Sprite 26 (gráfico),Sprites,64834,64881
+Green Beret,Sprite 26 (máscara),Sprites,64882,64929
+Green Beret,Tiles del decorado,Tiles,28744,30791
+Green Beret,Fuente e iconos,Fuente,32000,32767
+Green Beret,Pantalla de carga,Pantalla de carga,16384,23295

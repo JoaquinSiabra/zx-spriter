@@ -6,6 +6,8 @@ No busca gráficos mirando la memoria a ojo. Ejecuta el juego en un emulador ([S
 
 Es también una *skill* de Claude: `SKILL.md` describe el método paso a paso.
 
+Página del proyecto, con el método, los datos de tres juegos y un juego propio: <https://joaquinsiabra.github.io/zx-spriter/> (fuente en `docs/`).
+
 ## Requisitos
 
 ```bash

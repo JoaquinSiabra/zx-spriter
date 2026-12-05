@@ -1,0 +1,387 @@
+juego,n,tamano,ancho,alto,mascara,direccion_hex
+Monty on the Run,0,16x16,16,16,no,0x6000
+Monty on the Run,1,16x16,16,16,no,0x6020
+Monty on the Run,2,16x16,16,16,no,0x6040
+Monty on the Run,3,16x16,16,16,no,0x6060
+Monty on the Run,4,16x16,16,16,no,0x6080
+Monty on the Run,5,16x16,16,16,no,0x60A0
+Monty on the Run,6,16x16,16,16,no,0x60C0
+Monty on the Run,7,16x16,16,16,no,0x60E0
+Monty on the Run,8,16x16,16,16,no,0x6100
+Monty on the Run,9,16x16,16,16,no,0x6120
+Monty on the Run,10,16x16,16,16,no,0x6140
+Monty on the Run,11,16x16,16,16,no,0x6160
+Monty on the Run,12,16x16,16,16,no,0x6180
+Monty on the Run,13,16x16,16,16,no,0x61A0
+Monty on the Run,14,16x16,16,16,no,0x61C0
+Monty on the Run,15,16x16,16,16,no,0x61E0
+Monty on the Run,16,16x16,16,16,no,0x6200
+Monty on the Run,17,16x16,16,16,no,0x6220
+Monty on the Run,18,16x16,16,16,no,0x6240
+Monty on the Run,19,16x16,16,16,no,0x6260
+Monty on the Run,20,16x16,16,16,no,0x6280
+Monty on the Run,21,16x16,16,16,no,0x62A0
+Monty on the Run,22,16x16,16,16,no,0x62C0
+Monty on the Run,23,16x16,16,16,no,0x62E0
+Monty on the Run,24,16x16,16,16,no,0x6300
+Monty on the Run,25,16x16,16,16,no,0x6320
+Monty on the Run,26,16x16,16,16,no,0x6340
+Monty on the Run,27,16x16,16,16,no,0x6360
+Monty on the Run,28,16x16,16,16,no,0x6380
+Monty on the Run,29,16x16,16,16,no,0x63A0
+Monty on the Run,30,16x16,16,16,no,0x63C0
+Monty on the Run,31,16x16,16,16,no,0x63E0
+Monty on the Run,32,16x16,16,16,no,0x6400
+Monty on the Run,33,16x16,16,16,no,0x6420
+Monty on the Run,34,16x16,16,16,no,0x6440
+Monty on the Run,35,16x16,16,16,no,0x6460
+Monty on the Run,36,16x16,16,16,no,0x6480
+Monty on the Run,37,16x16,16,16,no,0x64A0
+Monty on the Run,38,16x16,16,16,no,0x64C0
+Monty on the Run,39,16x16,16,16,no,0x64E0
+Monty on the Run,40,16x16,16,16,no,0x6500
+Monty on the Run,41,16x16,16,16,no,0x6520
+Monty on the Run,42,16x16,16,16,no,0x6540
+Monty on the Run,43,16x16,16,16,no,0x6560
+Monty on the Run,44,16x16,16,16,no,0x6580
+Monty on the Run,45,16x16,16,16,no,0x65A0
+Monty on the Run,46,16x16,16,16,no,0x65C0
+Monty on the Run,47,16x16,16,16,no,0x65E0
+Monty on the Run,48,16x16,16,16,no,0x6600
+Monty on the Run,49,16x16,16,16,no,0x6620
+Monty on the Run,50,16x16,16,16,no,0x6640
+Monty on the Run,51,16x16,16,16,no,0x6660
+Monty on the Run,52,16x16,16,16,no,0x6680
+Monty on the Run,53,16x16,16,16,no,0x66A0
+Monty on the Run,54,16x16,16,16,no,0x66C0
+Monty on the Run,55,16x16,16,16,no,0x66E0
+Monty on the Run,56,16x16,16,16,no,0x6700
+Monty on the Run,57,16x16,16,16,no,0x6720
+Monty on the Run,58,16x16,16,16,no,0x6740
+Monty on the Run,59,16x16,16,16,no,0x6760
+Monty on the Run,60,16x16,16,16,no,0x6780
+Monty on the Run,61,16x16,16,16,no,0x67A0
+Monty on the Run,62,16x16,16,16,no,0x67C0
+Monty on the Run,63,16x16,16,16,no,0x67E0
+Monty on the Run,64,16x16,16,16,no,0x6800
+Monty on the Run,65,16x16,16,16,no,0x6820
+Monty on the Run,66,16x16,16,16,no,0x6840
+Monty on the Run,67,16x16,16,16,no,0x6860
+Monty on the Run,68,16x16,16,16,no,0x6880
+Monty on the Run,69,16x16,16,16,no,0x68A0
+Monty on the Run,70,16x16,16,16,no,0x68C0
+Monty on the Run,71,16x16,16,16,no,0x68E0
+Monty on the Run,72,16x16,16,16,no,0x6900
+Monty on the Run,73,16x16,16,16,no,0x6920
+Monty on the Run,74,16x16,16,16,no,0x6940
+Monty on the Run,75,16x16,16,16,no,0x6960
+Monty on the Run,76,16x16,16,16,no,0x6980
+Monty on the Run,77,16x16,16,16,no,0x69A0
+Monty on the Run,78,16x16,16,16,no,0x69C0
+Monty on the Run,79,16x16,16,16,no,0x69E0
+Monty on the Run,80,16x16,16,16,no,0x6A00
+Monty on the Run,81,16x16,16,16,no,0x6A20
+Monty on the Run,82,16x16,16,16,no,0x6A40
+Monty on the Run,83,16x16,16,16,no,0x6A60
+Monty on the Run,84,16x16,16,16,no,0x6A80
+Monty on the Run,85,16x16,16,16,no,0x6AA0
+Monty on the Run,86,16x16,16,16,no,0x6AC0
+Monty on the Run,87,16x16,16,16,no,0x6AE0
+Monty on the Run,88,16x16,16,16,no,0x6B00
+Monty on the Run,89,16x16,16,16,no,0x6B20
+Monty on the Run,90,16x16,16,16,no,0x6B40
+Monty on the Run,91,16x16,16,16,no,0x6B60
+Monty on the Run,92,16x16,16,16,no,0x6B80
+Monty on the Run,93,16x16,16,16,no,0x6BA0
+Monty on the Run,94,16x16,16,16,no,0x6BC0
+Monty on the Run,95,16x16,16,16,no,0x6BE0
+Monty on the Run,96,16x16,16,16,no,0x6C00
+Monty on the Run,97,16x16,16,16,no,0x6C20
+Monty on the Run,98,16x16,16,16,no,0x6C40
+Monty on the Run,99,16x16,16,16,no,0x6C60
+Monty on the Run,100,16x16,16,16,no,0x6C80
+Monty on the Run,101,16x16,16,16,no,0x6CA0
+Monty on the Run,102,16x16,16,16,no,0x6CC0
+Monty on the Run,103,16x16,16,16,no,0x6CE0
+Monty on the Run,104,16x16,16,16,no,0x6D00
+Monty on the Run,105,16x16,16,16,no,0x6D20
+Monty on the Run,106,16x16,16,16,no,0x6D40
+Monty on the Run,107,16x16,16,16,no,0x6D60
+Monty on the Run,108,16x16,16,16,no,0x6D80
+Monty on the Run,109,16x16,16,16,no,0x6DA0
+Monty on the Run,110,16x16,16,16,no,0x6DC0
+Monty on the Run,111,16x16,16,16,no,0x6DE0
+Monty on the Run,112,16x16,16,16,no,0x6E00
+Monty on the Run,113,16x16,16,16,no,0x6E20
+Monty on the Run,114,16x16,16,16,no,0x6E40
+Monty on the Run,115,16x16,16,16,no,0x6E60
+Monty on the Run,116,16x16,16,16,no,0x6E80
+Monty on the Run,117,16x16,16,16,no,0x6EA0
+Monty on the Run,118,16x16,16,16,no,0x6EC0
+Monty on the Run,119,16x16,16,16,no,0x6EE0
+Monty on the Run,120,16x16,16,16,no,0x6F00
+Monty on the Run,121,16x16,16,16,no,0x6F20
+Monty on the Run,122,16x16,16,16,no,0x6F40
+Monty on the Run,123,16x16,16,16,no,0x6F60
+Monty on the Run,124,16x16,16,16,no,0x6F80
+Monty on the Run,125,16x16,16,16,no,0x6FA0
+Monty on the Run,126,16x16,16,16,no,0x6FC0
+Monty on the Run,127,16x16,16,16,no,0x6FE0
+Monty on the Run,128,16x16,16,16,no,0x7000
+Monty on the Run,129,16x16,16,16,no,0x7020
+Monty on the Run,130,16x16,16,16,no,0x7040
+Monty on the Run,131,16x16,16,16,no,0x7060
+Monty on the Run,132,16x16,16,16,no,0x7080
+Monty on the Run,133,16x16,16,16,no,0x70A0
+Monty on the Run,134,16x16,16,16,no,0x70C0
+Monty on the Run,135,16x16,16,16,no,0x70E0
+Monty on the Run,136,16x16,16,16,no,0x7100
+Monty on the Run,137,16x16,16,16,no,0x7120
+Monty on the Run,138,16x16,16,16,no,0x7140
+Monty on the Run,139,16x16,16,16,no,0x7160
+Monty on the Run,140,16x16,16,16,no,0x7180
+Monty on the Run,141,16x16,16,16,no,0x71A0
+Monty on the Run,142,16x16,16,16,no,0x71C0
+Monty on the Run,143,16x16,16,16,no,0x71E0
+Monty on the Run,144,16x16,16,16,no,0x7200
+Monty on the Run,145,16x16,16,16,no,0x7220
+Monty on the Run,146,16x16,16,16,no,0x7240
+Monty on the Run,147,16x16,16,16,no,0x7260
+Monty on the Run,148,16x16,16,16,no,0x7280
+Monty on the Run,149,16x16,16,16,no,0x72A0
+Monty on the Run,150,16x16,16,16,no,0x72C0
+Monty on the Run,151,16x16,16,16,no,0x72E0
+Monty on the Run,152,16x16,16,16,no,0x7300
+Monty on the Run,153,16x16,16,16,no,0x7320
+Monty on the Run,154,16x16,16,16,no,0x7340
+Monty on the Run,155,16x16,16,16,no,0x7360
+Monty on the Run,156,16x16,16,16,no,0x7380
+Monty on the Run,157,16x16,16,16,no,0x73A0
+Monty on the Run,158,16x16,16,16,no,0x73C0
+Monty on the Run,159,16x16,16,16,no,0x73E0
+Monty on the Run,160,16x16,16,16,no,0x7400
+Monty on the Run,161,16x16,16,16,no,0x7420
+Monty on the Run,162,16x16,16,16,no,0x7440
+Monty on the Run,163,16x16,16,16,no,0x7460
+Monty on the Run,164,16x16,16,16,no,0x7480
+Monty on the Run,165,16x16,16,16,no,0x74A0
+Monty on the Run,166,16x16,16,16,no,0x74C0
+Monty on the Run,167,16x16,16,16,no,0x74E0
+Monty on the Run,168,16x16,16,16,no,0x7500
+Monty on the Run,169,16x16,16,16,no,0x7520
+Monty on the Run,170,16x16,16,16,no,0x7540
+Monty on the Run,171,16x16,16,16,no,0x7560
+Monty on the Run,172,16x16,16,16,no,0x7580
+Monty on the Run,173,16x16,16,16,no,0x75A0
+Monty on the Run,174,16x16,16,16,no,0x75C0
+Monty on the Run,175,16x16,16,16,no,0x75E0
+Monty on the Run,176,16x16,16,16,no,0x7600
+Monty on the Run,177,16x16,16,16,no,0x7620
+Monty on the Run,178,16x16,16,16,no,0x7640
+Monty on the Run,179,16x16,16,16,no,0x7660
+Monty on the Run,180,16x16,16,16,no,0x7680
+Monty on the Run,181,16x16,16,16,no,0x76A0
+Monty on the Run,182,16x16,16,16,no,0x76C0
+Monty on the Run,183,16x16,16,16,no,0x76E0
+Monty on the Run,184,16x16,16,16,no,0x7700
+Monty on the Run,185,16x16,16,16,no,0x7720
+Monty on the Run,186,16x16,16,16,no,0x7740
+Monty on the Run,187,16x16,16,16,no,0x7760
+Monty on the Run,188,16x16,16,16,no,0x7780
+Monty on the Run,189,16x16,16,16,no,0x77A0
+Monty on the Run,190,16x16,16,16,no,0x77C0
+Monty on the Run,191,16x16,16,16,no,0x77E0
+Monty on the Run,192,16x16,16,16,no,0x7800
+Monty on the Run,193,16x16,16,16,no,0x7820
+Monty on the Run,194,16x16,16,16,no,0x7840
+Monty on the Run,195,16x16,16,16,no,0x7860
+Monty on the Run,196,16x16,16,16,no,0x7880
+Monty on the Run,197,16x16,16,16,no,0x78A0
+Monty on the Run,198,16x16,16,16,no,0x78C0
+Monty on the Run,199,16x16,16,16,no,0x78E0
+Monty on the Run,200,16x16,16,16,no,0x7900
+Monty on the Run,201,16x16,16,16,no,0x7920
+Monty on the Run,202,16x16,16,16,no,0x7940
+Monty on the Run,203,16x16,16,16,no,0x7960
+Monty on the Run,204,16x16,16,16,no,0x7980
+Monty on the Run,205,16x16,16,16,no,0x79A0
+Monty on the Run,206,16x16,16,16,no,0x79C0
+Monty on the Run,207,16x16,16,16,no,0x79E0
+Monty on the Run,208,16x16,16,16,no,0x7A00
+Monty on the Run,209,16x16,16,16,no,0x7A20
+Monty on the Run,210,16x16,16,16,no,0x7A40
+Monty on the Run,211,16x16,16,16,no,0x7A60
+Monty on the Run,212,16x16,16,16,no,0x7A80
+Monty on the Run,213,16x16,16,16,no,0x7AA0
+Monty on the Run,214,16x16,16,16,no,0x7AC0
+Monty on the Run,215,16x16,16,16,no,0x7AE0
+Monty on the Run,216,16x16,16,16,no,0x7B00
+Monty on the Run,217,16x16,16,16,no,0x7B20
+Monty on the Run,218,16x16,16,16,no,0x7B40
+Monty on the Run,219,16x16,16,16,no,0x7B60
+Monty on the Run,220,16x16,16,16,no,0x7B80
+Monty on the Run,221,16x16,16,16,no,0x7BA0
+Monty on the Run,222,16x16,16,16,no,0x7BC0
+Monty on the Run,223,16x16,16,16,no,0x7BE0
+Monty on the Run,224,16x16,16,16,no,0x7C00
+Monty on the Run,225,16x16,16,16,no,0x7C20
+Monty on the Run,226,16x16,16,16,no,0x7C40
+Monty on the Run,227,16x16,16,16,no,0x7C60
+Monty on the Run,228,16x16,16,16,no,0x7C80
+Monty on the Run,229,16x16,16,16,no,0x7CA0
+Monty on the Run,230,16x16,16,16,no,0x7CC0
+Monty on the Run,231,16x16,16,16,no,0x7CE0
+Monty on the Run,232,16x16,16,16,no,0x7D00
+Monty on the Run,233,16x16,16,16,no,0x7D20
+Monty on the Run,234,16x16,16,16,no,0x7D40
+Monty on the Run,235,16x16,16,16,no,0x7D60
+Monty on the Run,236,16x16,16,16,no,0x7D80
+Monty on the Run,237,16x16,16,16,no,0x7DA0
+Monty on the Run,238,16x16,16,16,no,0x7DC0
+Monty on the Run,239,16x16,16,16,no,0x7DE0
+Monty on the Run,240,16x16,16,16,no,0x7E00
+Monty on the Run,241,16x16,16,16,no,0x7E20
+Monty on the Run,242,16x16,16,16,no,0x7E40
+Monty on the Run,243,16x16,16,16,no,0x7E60
+Monty on the Run,244,16x16,16,16,no,0x7E80
+Monty on the Run,245,16x16,16,16,no,0x7EA0
+Monty on the Run,246,16x16,16,16,no,0x7EC0
+Monty on the Run,247,16x16,16,16,no,0x7EE0
+Monty on the Run,248,16x16,16,16,no,0x7F00
+Monty on the Run,249,16x16,16,16,no,0x7F20
+Monty on the Run,250,16x16,16,16,no,0x7F40
+Monty on the Run,251,16x16,16,16,no,0x7F60
+Monty on the Run,252,16x16,16,16,no,0x7F80
+Monty on the Run,253,16x16,16,16,no,0x7FA0
+Monty on the Run,254,16x16,16,16,no,0x7FC0
+Monty on the Run,255,16x16,16,16,no,0x7FE0
+Monty on the Run,256,16x16,16,16,no,0x8000
+Monty on the Run,257,16x16,16,16,no,0x8020
+Monty on the Run,258,16x16,16,16,no,0x8040
+Monty on the Run,259,16x16,16,16,no,0x8060
+Monty on the Run,260,16x16,16,16,no,0x8080
+Monty on the Run,261,16x16,16,16,no,0x80A0
+Monty on the Run,262,16x16,16,16,no,0x80C0
+Monty on the Run,263,16x16,16,16,no,0x80E0
+Monty on the Run,264,16x16,16,16,no,0x8100
+Monty on the Run,265,16x16,16,16,no,0x8120
+Monty on the Run,266,16x16,16,16,no,0x8140
+Monty on the Run,267,16x16,16,16,no,0x8160
+Monty on the Run,268,16x16,16,16,no,0x8180
+Monty on the Run,269,16x16,16,16,no,0x81A0
+Monty on the Run,270,16x16,16,16,no,0x81C0
+Monty on the Run,271,16x16,16,16,no,0x81E0
+Monty on the Run,272,16x16,16,16,no,0x8200
+Monty on the Run,273,16x16,16,16,no,0x8220
+Monty on the Run,274,16x16,16,16,no,0x8240
+Monty on the Run,275,16x16,16,16,no,0x8260
+Monty on the Run,276,16x16,16,16,no,0x8280
+Monty on the Run,277,16x16,16,16,no,0x82A0
+Monty on the Run,278,16x16,16,16,no,0x82C0
+Monty on the Run,279,16x16,16,16,no,0x82E0
+Monty on the Run,280,16x16,16,16,no,0x8300
+Monty on the Run,281,16x16,16,16,no,0x8320
+Monty on the Run,282,16x16,16,16,no,0x8340
+Monty on the Run,283,16x16,16,16,no,0x8360
+Monty on the Run,284,16x16,16,16,no,0x8380
+Monty on the Run,285,16x16,16,16,no,0x83A0
+Monty on the Run,286,16x16,16,16,no,0x83C0
+Monty on the Run,287,16x16,16,16,no,0x83E0
+Jack the Nipper,0,16x16,16,16,sí,0xE000
+Jack the Nipper,1,16x16,16,16,sí,0xE040
+Jack the Nipper,2,16x16,16,16,sí,0xE080
+Jack the Nipper,3,16x16,16,16,sí,0xE0C0
+Jack the Nipper,4,16x16,16,16,sí,0xE100
+Jack the Nipper,5,16x16,16,16,sí,0xE140
+Jack the Nipper,6,16x16,16,16,sí,0xE180
+Jack the Nipper,7,16x16,16,16,sí,0xE1C0
+Jack the Nipper,8,16x16,16,16,sí,0xE200
+Jack the Nipper,9,16x16,16,16,sí,0xE240
+Jack the Nipper,10,16x16,16,16,sí,0xE280
+Jack the Nipper,11,16x16,16,16,sí,0xE2C0
+Jack the Nipper,12,16x16,16,16,sí,0xE300
+Jack the Nipper,13,16x16,16,16,sí,0xE340
+Jack the Nipper,14,16x16,16,16,sí,0xE380
+Jack the Nipper,15,16x16,16,16,sí,0xE3C0
+Jack the Nipper,16,16x16,16,16,sí,0xE400
+Jack the Nipper,17,16x16,16,16,sí,0xE440
+Jack the Nipper,18,16x16,16,16,sí,0xE480
+Jack the Nipper,19,16x16,16,16,sí,0xE4C0
+Jack the Nipper,20,16x16,16,16,sí,0xE500
+Jack the Nipper,21,16x16,16,16,sí,0xE540
+Jack the Nipper,22,16x16,16,16,sí,0xE580
+Jack the Nipper,23,16x16,16,16,sí,0xE5C0
+Jack the Nipper,24,16x16,16,16,sí,0xE5E0
+Jack the Nipper,25,16x16,16,16,sí,0xE640
+Jack the Nipper,26,16x16,16,16,sí,0xE660
+Jack the Nipper,27,16x16,16,16,sí,0xE6C0
+Jack the Nipper,28,16x16,16,16,sí,0xE6E0
+Jack the Nipper,29,16x16,16,16,sí,0xE740
+Jack the Nipper,30,16x16,16,16,sí,0xE760
+Jack the Nipper,31,16x16,16,16,sí,0xE7C0
+Jack the Nipper,32,16x16,16,16,sí,0xE7E0
+Jack the Nipper,33,16x16,16,16,sí,0xE840
+Jack the Nipper,34,16x16,16,16,sí,0xE860
+Jack the Nipper,35,16x16,16,16,sí,0xE880
+Jack the Nipper,36,16x16,16,16,sí,0xE8A0
+Jack the Nipper,37,16x24,16,24,sí,0xE940
+Jack the Nipper,38,16x24,16,24,sí,0xE970
+Jack the Nipper,39,16x24,16,24,sí,0xEA00
+Jack the Nipper,40,16x24,16,24,sí,0xEA30
+Jack the Nipper,41,16x24,16,24,sí,0xEAC0
+Jack the Nipper,42,16x24,16,24,sí,0xEAF0
+Jack the Nipper,43,16x24,16,24,sí,0xEB80
+Jack the Nipper,44,16x24,16,24,sí,0xEBB0
+Jack the Nipper,45,24x24,24,24,sí,0xEC40
+Jack the Nipper,46,24x24,24,24,sí,0xECD0
+Jack the Nipper,47,24x24,24,24,sí,0xED18
+Jack the Nipper,48,24x24,24,24,sí,0xED60
+Jack the Nipper,49,24x24,24,24,sí,0xEDA8
+Jack the Nipper,50,24x24,24,24,no,0xEF10
+Jack the Nipper,51,24x24,24,24,no,0xEF58
+Jack the Nipper,52,24x24,24,24,no,0xEFA0
+Jack the Nipper,53,24x32,24,32,sí,0xEFE8
+Jack the Nipper,54,24x32,24,32,sí,0xF048
+Jack the Nipper,55,24x32,24,32,sí,0xF168
+Jack the Nipper,56,24x32,24,32,sí,0xF1C8
+Jack the Nipper,57,24x32,24,32,sí,0xF2E8
+Jack the Nipper,58,24x32,24,32,sí,0xF348
+Jack the Nipper,59,24x32,24,32,sí,0xF468
+Jack the Nipper,60,24x32,24,32,sí,0xF4C8
+Jack the Nipper,61,24x32,24,32,sí,0xF5E8
+Jack the Nipper,62,24x32,24,32,sí,0xF648
+Jack the Nipper,63,24x40,24,40,sí,0xF768
+Jack the Nipper,64,24x40,24,40,sí,0xF7E0
+Jack the Nipper,65,24x40,24,40,sí,0xF948
+Jack the Nipper,66,24x40,24,40,sí,0xF9C0
+Jack the Nipper,67,24x40,24,40,sí,0xFB28
+Jack the Nipper,68,24x40,24,40,sí,0xFBA0
+Jack the Nipper,69,24x40,24,40,sí,0xFD08
+Jack the Nipper,70,24x40,24,40,sí,0xFD80
+Green Beret,0,32x24,32,24,sí,0x8800
+Green Beret,1,32x24,32,24,sí,0x8B00
+Green Beret,2,32x24,32,24,sí,0x8E00
+Green Beret,3,32x24,32,24,sí,0x9100
+Green Beret,4,32x24,32,24,sí,0x9400
+Green Beret,5,32x6,32,6,sí,0x9700
+Green Beret,6,32x6,32,6,sí,0x97C0
+Green Beret,7,32x3,32,3,sí,0x9880
+Green Beret,8,32x3,32,3,sí,0x98E0
+Green Beret,9,32x24,32,24,sí,0x9A00
+Green Beret,10,32x24,32,24,sí,0x9D00
+Green Beret,11,32x24,32,24,sí,0xDC02
+Green Beret,12,32x24,32,24,sí,0xDF02
+Green Beret,13,32x24,32,24,sí,0xD602
+Green Beret,14,32x24,32,24,sí,0xD902
+Green Beret,15,32x8,32,8,sí,0xCD54
+Green Beret,16,32x8,32,8,sí,0xCE54
+Green Beret,17,32x24,32,24,sí,0xEBC2
+Green Beret,18,32x24,32,24,sí,0xE8C2
+Green Beret,19,32x24,32,24,sí,0xEEC2
+Green Beret,20,32x6,32,6,sí,0xF7C2
+Green Beret,21,32x3,32,3,sí,0x9940
+Green Beret,22,32x3,32,3,sí,0x99A0
+Green Beret,23,32x24,32,24,sí,0xF1C2
+Green Beret,24,32x16,32,16,sí,0xF942
+Green Beret,25,32x16,32,16,sí,0xFB42
+Green Beret,26,32x3,32,3,sí,0xFD42

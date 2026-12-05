@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Plumín</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Chakra+Petch:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: juguetón, como una cinta de 1985 cargada en casa
+   IDEA: un ordenador doméstico de 8 bits: borde de color, pantalla de 256x192, tintas brillantes
+   PICTURE: la propia pantalla del juego, grande, en una carcasa negra con teclas
+   COLOUR and TYPE: noche negra y tintas del Spectrum (cian, amarillo, magenta); Press Start 2P + Chakra Petch
+   LAYOUT: título breve, juego centrado, barra de estado, controles táctiles y leyenda de teclas debajo */
+:root{color-scheme:dark;--bg:#0b0c10;--ink:#e9ecf2;--dim:#9096a6;--case:#16181f;--edge:#2a2e3a;--cy:#00e5ff;--ye:#ffe600}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Chakra Petch",system-ui,sans-serif;overflow-x:clip}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{max-width:900px;margin:0 auto;padding:clamp(18px,3vw,32px) max(4vw,14px) 12px;display:flex;align-items:baseline;gap:8px 16px;flex-wrap:wrap}
+.top h1{margin:0;font:400 clamp(20px,3.4vw,30px)/1.1 "Press Start 2P",monospace;color:var(--ye)}
+.top p{margin:0;color:var(--dim);font-size:16px}
+</style>
+<header class="top"><h1>Plumín</h1><p>Un pajarillo, semillas y avispas. Recógelas todas y vuelve al nido.</p></header>
+
+<style>
+.case{max-width:900px;margin:0 auto;padding:0 max(4vw,14px) 28px}
+.bezel{background:linear-gradient(#1d2029,#121419);border:1px solid var(--edge);border-radius:18px;padding:clamp(10px,2.4vw,22px);box-shadow:0 20px 50px #0008,inset 0 1px 0 #ffffff14}
+.border{background:#0000cd;padding:clamp(10px,3.2vw,30px);border-radius:6px}
+canvas{display:block;width:100%;aspect-ratio:4/3;image-rendering:pixelated;image-rendering:crisp-edges;background:#000;cursor:pointer;outline:none}
+canvas:focus-visible{box-shadow:0 0 0 3px var(--cy)}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:12px;font:400 10px/1.7 "Press Start 2P",monospace;color:var(--dim)}
+.bar span:last-child{display:flex;gap:8px}
+.bar button{font:inherit;color:var(--ink);background:#22252f;border:1px solid var(--edge);border-radius:8px;padding:10px 12px;min-height:44px;cursor:pointer}
+.bar button:focus-visible,.pad button:focus-visible{outline:2px solid var(--cy);outline-offset:2px}
+.pad{display:none;justify-content:space-between;gap:12px;margin-top:14px}
+.pad div{display:flex;gap:12px}
+.pad button{width:76px;height:66px;border-radius:14px;border:1px solid var(--edge);background:#1f222b;color:var(--ink);font:400 18px "Press Start 2P",monospace;touch-action:none;user-select:none;-webkit-user-select:none}
+.pad button.on{background:#2f3442;border-color:var(--cy)}
+@media (pointer:coarse){.pad{display:flex}}
+</style>
+<main class="case">
+  <div class="bezel">
+    <div class="border" id="border"><canvas id="scr" width="256" height="192" tabindex="0" aria-label="Pantalla del juego Plumín"></canvas></div>
+    <div class="bar"><span id="status">Pulsa espacio o toca la pantalla para empezar</span><span><button id="pause" type="button">Pausa</button><button id="mute" type="button">Sonido: sí</button></span></div>
+    <div class="pad" aria-hidden="true"><div><button data-k="L" tabindex="-1">◀</button><button data-k="R" tabindex="-1">▶</button></div><button data-k="J" tabindex="-1">▲</button></div>
+  </div>
+
+<style>
+.keys{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:12px;margin-top:20px}
+.k{background:var(--case);border:1px solid var(--edge);border-radius:12px;padding:12px 14px}
+.k b{display:block;font:400 10px/1.8 "Press Start 2P",monospace;color:var(--cy);margin-bottom:4px}
+.k span{color:var(--dim);font-size:15px}
+kbd{font:600 13px "Chakra Petch",sans-serif;color:var(--ink);background:#262a35;border:1px solid #3a3f4e;border-bottom-width:3px;border-radius:6px;padding:1px 7px;white-space:nowrap}
+.note{color:var(--dim);font-size:13px;margin:18px 2px 0}
+</style>
+  <section class="keys" aria-label="Controles">
+    <div class="k"><b>Andar</b><span><kbd>O</kbd> <kbd>P</kbd> o las flechas</span></div>
+    <div class="k"><b>Saltar y aletear</b><span><kbd>Espacio</kbd>, <kbd>Q</kbd> o <kbd>↑</kbd>. En el aire, otra vez para aletear (dos veces); mantenlo al caer para planear.</span></div>
+    <div class="k"><b>Peligros</b><span>Avispas, escarabajos y espinos. Tienes tres vidas.</span></div>
+    <div class="k"><b>Pausa y sonido</b><span><kbd>H</kbd> pausa · <kbd>M</kbd> sonido</span></div>
+  </section>
+  <p class="note">Sprites, niveles y efectos originales, hechos para esta página. Tres niveles; al acabarlos vuelven a empezar, más rápidos.</p>
+</main>
+
+<script>
+{
+const cv = document.getElementById('scr'), cx = cv.getContext('2d');
+const borderEl = document.getElementById('border'), statusEl = document.getElementById('status');
+const muteBtn = document.getElementById('mute'), pauseBtn = document.getElementById('pause');
+const C = {k:'#000000', b:'#0000cd', r:'#cd0000', m:'#cd00cd', g:'#00cd00', c:'#00cdcd', y:'#cdcd00', w:'#cdcdcd',
+           B:'#0000ff', R:'#ff0000', M:'#ff00ff', G:'#00ff00', Cy:'#00ffff', Y:'#ffff00', W:'#ffffff'};
+
+// ---------- gráficos ----------
+function mk(rows, col) {
+  const c = document.createElement('canvas'); c.width = rows[0].length; c.height = rows.length;
+  const x = c.getContext('2d'); x.fillStyle = col;
+  rows.forEach((r, y) => { for (let i = 0; i < r.length; i++) if (r[i] === 'X') x.fillRect(i, y, 1, 1); });
+  return c;
+}
+function flip(c) {
+  const f = document.createElement('canvas'); f.width = c.width; f.height = c.height;
+  const x = f.getContext('2d'); x.translate(c.width, 0); x.scale(-1, 1); x.drawImage(c, 0, 0); return f;
+}
+const pair = (rows, col) => { const a = mk(rows, col); return [a, flip(a)]; };   // [derecha, izquierda]
+function tile(bytes, col) {
+  const c = document.createElement('canvas'); c.width = c.height = 8;
+  const x = c.getContext('2d'); x.fillStyle = col;
+  bytes.forEach((v, y) => { for (let i = 0; i < 8; i++) if (v & (128 >> i)) x.fillRect(i, y, 1, 1); });
+  return c;
+}
+const HEAD = ['................','........XXXX....','.......XXXXXX...','......XXXXX.XX..','......XXXXXXXXXX','......XXXXXXXX..'];
+const BODY = ['..XXXXXXXXXXXX..','.XXXX..XXXXXXX..','XXXXXX..XXXXXX..','XX..XXX..XXXX...','....XXXXXXXXX...','.....XXXXXXX....'];
+const S = {
+  walk1: pair([...HEAD, ...BODY, '......X...X.....', '......X...X.....', '.....XX..XX.....', '................'], C.Cy),
+  walk2: pair([...HEAD, ...BODY, '.......X.X......', '......X...X.....', '.....XX...XX....', '................'], C.Cy),
+  up: pair(['................','........XXXX....','.......XXXXXX...','..XX..XXXXX.XX..','..XXX.XXXXXXXXXX','...XXXXXXXXXXX..',
+            '...XXXXXXXXXXX..','XXXXXXXXXXXXXX..','XX..XXXXXXXXXX..','....XXXXXXXXX...','....XXXXXXXXX...','.....XXXXXXX....',
+            '......XX.XX.....','................','................','................'], C.Cy),
+  down: pair([...HEAD, '...XXXXXXXXXXX..','XXXXXXXXXXXXXX..','XX.XXXXXXXXXXX..','...XXXXXXXXXX...','..XXX.XXXXXXX...',
+              '.XXX...XXXXX....','XX.....X..X.....','................','................','................'], C.Cy),
+};
+const WASP = ['.....XXXXXXXXX..','....XX.X.X.XXXX.','XXX.X.X.X.XX.XX.','....XX.X.X.XXXX.','.....XXXXXXXXX..','.....X...X......','................'];
+S.wasp = [pair(['....XX..XX......','....XXX.XXX.....','.....XXXXX......', ...WASP], C.Y),
+          pair(['................','................','...XXXX.XXXX....', ...WASP], C.Y)];
+const BTL = ['....XXXXXX......','..XXXX.XXXXX....','.XXXXX.XXXXXXX..','XXXXXX.XXXXXXXX.','XXXXXX.XXXXXX.XX','.XXXXXXXXXXXXXX.'];
+S.beet = [pair([...BTL, '..X..X...X..X...', '.X..X...X..X....'], C.R), pair([...BTL, '.X..X...X..X....', '..X..X...X..X...'], C.R)];
+const NEST = ['X..X.X..X..X.X.X','.XXXXXXXXXXXXXX.','XX.XX.XX.XX.XX.X','.XXXXXXXXXXXXXX.','..XX.XX.XX.XX...','...XXXXXXXXXX...'];
+S.nestD = mk(NEST, C.y); S.nestY = mk(NEST, C.Y); S.nestW = mk(NEST, C.W);
+const T = {
+  grass: tile([0xFF,0x55,0x22,0x88,0x22,0x00,0x44,0x11], C.G),
+  soil:  tile([0x88,0x22,0x00,0x44,0x11,0x00,0x88,0x22], C.y),
+  leaf:  tile([0x66,0xFF,0xFF,0x7E,0x24,0x00,0x00,0x00], C.g),
+  branch:tile([0x00,0xFF,0xFF,0x52,0x10,0x00,0x00,0x00], C.y),
+  thorn: tile([0x00,0x00,0x24,0x24,0x66,0x66,0xFF,0xFF], C.M),
+  star:  tile([0x00,0x00,0x00,0x10,0x00,0x00,0x00,0x00], C.w),
+  seed:  tile([0x00,0x18,0x3C,0x7E,0x7E,0x3C,0x18,0x00], C.Y),
+  seed2: tile([0x00,0x18,0x34,0x7E,0x7E,0x3C,0x18,0x00], C.W),
+};
+
+// ---------- niveles: plataformas [fila, col1, col2, tipo], semillas [fila, col], espinos [fila, c1, c2] ----------
+const LV = [
+  { name: 'EL JARDIN', start: [16, 160], nest: [2, 28],
+    plat: [[3,26,31,'L'],[5,6,10,'L'],[7,20,25,'B'],[10,1,5,'B'],[10,13,17,'L'],[12,24,29,'L'],[14,7,12,'B'],[16,18,23,'L'],[17,1,4,'L']],
+    seeds: [[4,8],[6,23],[9,3],[9,14],[11,26],[13,9],[15,20],[16,2],[18,12],[19,22]],
+    thorns: [[19,14,15]], stars: [[1,3],[1,12],[1,23],[0,30],[5,18],[7,2]],
+    en: [{k:'w', x:60, y:100, x1:40, x2:210, v:.6}, {k:'b', x:200, y:168, x1:184, x2:240, v:.4}] },
+  { name: 'EL BOSQUE', start: [120, 160], nest: [1, 2],
+    plat: [[2,1,5,'L'],[4,9,14,'B'],[5,22,26,'L'],[7,1,4,'B'],[8,14,17,'L'],[8,26,30,'B'],[10,5,10,'B'],[12,18,23,'L'],[13,29,31,'L'],[14,1,4,'L'],[15,11,15,'L'],[17,22,28,'L'],[18,3,7,'B']],
+    seeds: [[3,12],[4,24],[6,3],[7,15],[7,28],[9,7],[11,20],[12,30],[13,2],[14,12],[16,25],[17,5],[19,30]],
+    thorns: [[19,11,12],[19,17,18]], stars: [[1,18],[1,28],[3,30],[10,24]],
+    en: [{k:'w', x:80, y:70, x1:40, x2:220, v:.7}, {k:'w', x:200, y:130, x1:100, x2:240, v:.55}, {k:'b', x:150, y:104, x1:144, x2:176, v:.4}] },
+  { name: 'LA TORMENTA', start: [56, 160], nest: [2, 14],
+    plat: [[3,12,18,'B'],[5,1,5,'L'],[5,24,29,'L'],[7,9,13,'L'],[8,19,23,'B'],[10,1,4,'B'],[10,28,31,'L'],[12,8,15,'B'],[13,21,24,'L'],[15,2,5,'L'],[16,14,17,'L'],[16,25,29,'B'],[18,6,10,'B'],[19,20,23,'L']],
+    seeds: [[4,3],[4,27],[6,11],[7,21],[9,2],[9,29],[11,12],[12,22],[14,3],[15,15],[15,27],[17,8],[18,22]],
+    thorns: [[19,3,4],[19,13,15],[19,28,29]], stars: [[1,4],[1,22],[1,31],[0,10]],
+    en: [{k:'w', x:30, y:52, x1:20, x2:230, v:.8}, {k:'w', x:150, y:96, x1:60, x2:200, v:.65}, {k:'w', x:200, y:140, x1:120, x2:240, v:.6}, {k:'b', x:70, y:104, x1:64, x2:112, v:.45}] },
+];
+
+// ---------- estado ----------
+const layer = document.createElement('canvas'); layer.width = 256; layer.height = 192;
+let grid, lvl, seeds, nest, ens, P, level = 0, score = 0, lives = 3, hi = 0;
+let state = 'title', frame = 0, msgT = 0, msgTxt = '', deadT = 0, flashT = 0, flashCol = '', lastBorder = '', lastStatus = '';
+try { hi = +localStorage.getItem('plumin-hi') || 0; } catch (e) {}
+
+function load(i) {
+  lvl = LV[i % LV.length];
+  grid = Array.from({length: 22}, () => Array(32).fill(' '));
+  for (const [r, a, b, t] of lvl.plat) for (let c = a; c <= b; c++) grid[r][c] = t;
+  for (const [r, a, b] of lvl.thorns) for (let c = a; c <= b; c++) grid[r][c] = 'T';
+  for (const [r, c] of lvl.stars) grid[r][c] = '.';
+  for (let c = 0; c < 32; c++) { grid[20][c] = 'G'; grid[21][c] = 'G'; }
+  seeds = lvl.seeds.map(([r, c]) => ({x: c * 8, y: (r + 2) * 8, got: false}));
+  nest = {x: lvl.nest[1] * 8, y: (lvl.nest[0] + 2) * 8};
+  const sp = 1 + 0.25 * Math.floor(i / LV.length);
+  ens = lvl.en.map(e => ({...e, v: e.v * sp, by: e.y, t: Math.floor(Math.random() * 100), dir: 1}));
+  const x = layer.getContext('2d'); x.clearRect(0, 0, 256, 192);
+  for (let r = 0; r < 22; r++) for (let c = 0; c < 32; c++) {
+    const t = grid[r][c];
+    const img = t === 'G' ? (grid[r - 1] && grid[r - 1][c] === 'G' ? T.soil : T.grass) : t === 'L' ? T.leaf : t === 'B' ? T.branch : t === 'T' ? T.thorn : t === '.' ? T.star : null;
+    if (img) x.drawImage(img, c * 8, (r + 2) * 8);
+  }
+  spawn();
+}
+function spawn() { P = {x: lvl.start[0], y: lvl.start[1], vy: 0, gr: true, fl: 2, face: 0, anim: 0, inv: 90}; }
+function tileAt(px, py) { const r = Math.floor((py - 16) / 8), c = Math.floor(px / 8); return (r < 0 || r > 21 || c < 0 || c > 31) ? ' ' : grid[r][c]; }
+const solid = (px, py) => 'GLB'.includes(tileAt(px, py));
+const hit = (ax, ay, aw, ah, bx, by, bw, bh) => ax < bx + bw && bx < ax + aw && ay < by + bh && by < ay + ah;
+const open = () => seeds.every(s => s.got);
+function flash(col, n) { flashCol = col; flashT = n; }
+function saveHi() { if (score > hi) { hi = score; try { localStorage.setItem('plumin-hi', hi); } catch (e) {} } }
+
+function startGame() { score = 0; lives = 3; level = 0; load(0); showMsg('NIVEL 1: ' + lvl.name); snd('start'); }
+function showMsg(t) { state = 'msg'; msgT = 110; msgTxt = t; }
+function die() { state = 'dead'; deadT = 70; lives--; snd('die'); flash(C.R, 24); }
+function levelUp() {
+  score += 500; saveHi(); level++; load(level); snd('level'); flash(C.W, 20);
+  showMsg((level % LV.length === 0 ? 'VUELTA ' + (Math.floor(level / LV.length) + 1) + ': ' : 'NIVEL ' + (level % LV.length + 1) + ': ') + lvl.name);
+}
+
+// ---------- entrada ----------
+const K = {L: false, R: false, J: false}; let jq = false;
+const KEYMAP = {ArrowLeft:'L', KeyO:'L', KeyA:'L', ArrowRight:'R', KeyP:'R', KeyD:'R', Space:'J', ArrowUp:'J', KeyQ:'J', KeyW:'J', KeyZ:'J'};
+const jp = () => { if (jq) { jq = false; return true; } return false; };
+addEventListener('keydown', e => {
+  const k = KEYMAP[e.code]; audio();
+  if (k) { e.preventDefault(); if (k === 'J' && !e.repeat) jq = true; K[k] = true; }
+  else if (e.code === 'KeyH' || e.code === 'Escape') togglePause();
+  else if (e.code === 'KeyM') toggleMute();
+});
+addEventListener('keyup', e => { const k = KEYMAP[e.code]; if (k) K[k] = false; });
+addEventListener('blur', () => { K.L = K.R = K.J = false; if (state === 'play') togglePause(); });
+cv.addEventListener('pointerdown', () => { audio(); cv.focus(); if (state === 'title' || state === 'over') jq = true; });
+pauseBtn.addEventListener('click', () => { audio(); togglePause(); });
+muteBtn.addEventListener('click', () => { audio(); toggleMute(); });
+document.querySelectorAll('.pad button').forEach(b => {
+  const k = b.dataset.k;
+  const on = e => { e.preventDefault(); audio(); K[k] = true; if (k === 'J') jq = true; b.classList.add('on'); try { b.setPointerCapture(e.pointerId); } catch (_) {} };
+  const off = () => { K[k] = false; b.classList.remove('on'); };
+  b.addEventListener('pointerdown', on); b.addEventListener('pointerup', off);
+  b.addEventListener('pointercancel', off); b.addEventListener('lostpointercapture', off);
+});
+function togglePause() { if (state === 'play') state = 'pause'; else if (state === 'pause') state = 'play'; pauseBtn.textContent = state === 'pause' ? 'Seguir' : 'Pausa'; }
+function toggleMute() { muted = !muted; muteBtn.textContent = 'Sonido: ' + (muted ? 'no' : 'sí'); }
+
+// ---------- sonido (beeper con onda cuadrada) ----------
+let ac = null, muted = false;
+function audio() {
+  if (!ac) { try { ac = new (window.AudioContext || window.webkitAudioContext)(); } catch (e) { return; } }
+  if (ac.state === 'suspended') ac.resume().catch(() => {});
+}
+function tone(f1, f2, d, when = 0) {
+  if (!ac || muted) return;
+  const t = ac.currentTime + when, o = ac.createOscillator(), g = ac.createGain();
+  o.type = 'square'; o.frequency.setValueAtTime(f1, t); o.frequency.exponentialRampToValueAtTime(f2, t + d);
+  g.gain.setValueAtTime(0.045, t); g.gain.exponentialRampToValueAtTime(0.001, t + d);
+  o.connect(g).connect(ac.destination); o.start(t); o.stop(t + d + 0.02);
+}
+const arp = (fs, d) => fs.forEach((f, i) => tone(f, f, d, i * d));
+const SFX = {jump: () => tone(300, 700, .12), flap: () => tone(520, 950, .07), seed: () => { tone(1200, 1200, .05); tone(1600, 1600, .06, .05); },
+  open: () => arp([523, 659, 784, 1046], .09), die: () => tone(600, 60, .5), level: () => arp([392, 523, 659, 784, 1046], .1), start: () => arp([262, 330, 392, 523], .08)};
+function snd(n) { if (SFX[n]) SFX[n](); }
+
+// ---------- lógica (50 pasos por segundo) ----------
+function step() {
+  frame++;
+  if (flashT > 0) flashT--;
+  if (state === 'title') { if (jp()) startGame(); return; }
+  if (state === 'pause') return;
+  if (state === 'msg') { if (--msgT <= 0) state = 'play'; jq = false; return; }
+  if (state === 'dead') { if (--deadT <= 0) { if (lives <= 0) { state = 'over'; msgT = 250; saveHi(); } else { spawn(); state = 'play'; } } return; }
+  if (state === 'over') { if (--msgT <= 0 || (msgT < 190 && jp())) state = 'title'; return; }
+
+  const p = P, dx = (K.R ? 1 : 0) - (K.L ? 1 : 0);
+  if (dx) { p.face = dx > 0 ? 0 : 1; p.anim++; }
+  p.x = Math.max(0, Math.min(240, p.x + dx * 1.25));
+  if (jp()) {
+    if (p.gr) { p.vy = -3.1; p.gr = false; p.fl = 2; snd('jump'); }
+    else if (p.fl > 0) { p.vy = -2.3; p.fl--; snd('flap'); }
+  }
+  if (!p.gr) {
+    p.vy = Math.min(p.vy + 0.16, (K.J && p.vy > 0) ? 0.9 : 3.2);
+    const pf = p.y + 16; p.y += p.vy; const nf = p.y + 16;
+    if (p.vy >= 0) {
+      const top = Math.floor((nf - 16) / 8) * 8 + 16;
+      if (pf <= top && nf >= top && (solid(p.x + 4, top + 1) || solid(p.x + 11, top + 1))) { p.y = top - 16; p.vy = 0; p.gr = true; p.fl = 2; }
+    }
+    if (p.y < 16) { p.y = 16; if (p.vy < 0) p.vy = 0; }
+  } else if (!(solid(p.x + 4, p.y + 17) || solid(p.x + 11, p.y + 17))) { p.gr = false; p.vy = 0; }
+  if (p.inv > 0) p.inv--;
+
+  for (const s of seeds) if (!s.got && hit(p.x + 3, p.y + 3, 10, 13, s.x + 1, s.y + 1, 6, 6)) {
+    s.got = true; score += 50; snd('seed'); flash(C.Y, 4);
+    if (open()) { snd('open'); flash(C.W, 16); }
+  }
+  for (const e of ens) {
+    e.t++; e.x += e.v * e.dir;
+    if (e.x < e.x1) { e.x = e.x1; e.dir = 1; } if (e.x > e.x2) { e.x = e.x2; e.dir = -1; }
+    if (e.k === 'w') e.y = e.by + Math.sin(e.t * 0.07) * 8;
+    if (p.inv === 0 && hit(p.x + 4, p.y + 4, 8, 11, e.x + 3, e.y + 2, 10, e.k === 'w' ? 7 : 5)) { die(); return; }
+  }
+  if (p.inv === 0 && [[5, 12], [10, 12], [7, 15]].some(([ox, oy]) => tileAt(p.x + ox, p.y + oy) === 'T')) { die(); return; }
+  if (open() && hit(p.x + 3, p.y + 3, 10, 13, nest.x, nest.y + 2, 16, 6)) levelUp();
+}
+
+// ---------- dibujo ----------
+function txt(s, x, y, col, size = 8) { cx.font = size + 'px "Press Start 2P", monospace'; cx.fillStyle = col; cx.textBaseline = 'top'; cx.fillText(s, x, y); }
+const ctr = (s, y, col, size = 8) => txt(s, Math.round((256 - s.length * size) / 2), y, col, size);
+const pad = (n, l) => String(n).padStart(l, '0');
+function box(t) {
+  const w = t.length * 8 + 16, x = Math.round((256 - w) / 2);
+  cx.fillStyle = C.k; cx.fillRect(x, 86, w, 22); cx.strokeStyle = C.W; cx.strokeRect(x + .5, 86.5, w - 1, 21);
+  txt(t, x + 8, 93, C.Y);
+}
+function birdFrame(p) { return !p.gr ? (p.vy < 0 ? S.up : S.down) : ((p.anim >> 3) & 1 ? S.walk2 : S.walk1); }
+function drawTitle() {
+  ctr('PLUMIN', 26, C.Y, 16);
+  const f = (frame >> 4) & 1 ? S.up[0] : S.down[0];
+  cx.drawImage(f, 112, 52 + Math.round(Math.sin(frame / 12) * 3), 32, 32);
+  cx.drawImage(S.wasp[(frame >> 2) & 1][1], 40, 66); cx.drawImage(T.seed, 190, 70); cx.drawImage(T.seed, 204, 62);
+  ctr('RECOGE LAS SEMILLAS', 104, C.W); ctr('Y VUELVE AL NIDO', 116, C.W);
+  if ((frame >> 5) & 1) ctr('PULSA ESPACIO', 146, C.Cy);
+  ctr('RECORD ' + pad(hi, 6), 172, C.M);
+}
+function hud() {
+  txt(pad(score, 6), 2, 4, C.W);
+  const got = seeds.filter(s => s.got).length;
+  txt('SEM ' + got + '/' + seeds.length, 64, 4, open() ? C.G : C.Y);
+  txt('N' + (level % LV.length + 1), 160, 4, C.Cy);
+  for (let i = 0; i < Math.min(lives, 3); i++) cx.drawImage(S.walk1[1], 238 - i * 17, 0);
+  cx.fillStyle = C.b; cx.fillRect(0, 15, 256, 1);
+}
+function render() {
+  cx.fillStyle = C.k; cx.fillRect(0, 0, 256, 192);
+  if (state === 'title') drawTitle();
+  else {
+    cx.drawImage(layer, 0, 0);
+    cx.drawImage(open() ? ((frame >> 3) & 1 ? S.nestW : S.nestY) : S.nestD, nest.x, nest.y + 2);
+    for (const s of seeds) if (!s.got) cx.drawImage(((frame + s.x) >> 4) & 1 ? T.seed2 : T.seed, s.x, s.y);
+    for (const e of ens) {
+      const set = e.k === 'w' ? S.wasp[(e.t >> 2) & 1] : S.beet[(e.t >> 3) & 1];
+      cx.drawImage(set[e.dir > 0 ? 0 : 1], Math.round(e.x), Math.round(e.y));
+    }
+    const blink = (frame >> 2) & 1;
+    if (!((state === 'dead' || P.inv > 0) && blink)) cx.drawImage(birdFrame(P)[P.face], Math.round(P.x), Math.round(P.y));
+    hud();
+    if (state === 'msg') box(msgTxt);
+    if (state === 'pause') box('PAUSA');
+    if (state === 'over') { box('FIN DE LA PARTIDA'); ctr('RECORD ' + pad(hi, 6), 116, C.M); }
+  }
+  const bc = flashT > 0 ? flashCol : C.b;
+  if (bc !== lastBorder) { borderEl.style.background = bc; lastBorder = bc; }
+  const st = state === 'title' ? 'Pulsa espacio o toca la pantalla para empezar'
+    : state === 'pause' ? 'En pausa: H o el botón para seguir'
+    : state === 'over' ? 'Fin de la partida · récord ' + hi
+    : 'Nivel ' + (level % LV.length + 1) + ' · ' + lvl.name.toLowerCase() + (open() ? ' · ¡al nido!' : '');
+  if (st !== lastStatus) { statusEl.textContent = st; lastStatus = st; }
+}
+
+let acc = 0, last = performance.now();
+function loop(t) {
+  acc += Math.min(250, t - last); last = t;
+  while (acc >= 20) { step(); acc -= 20; }
+  render(); requestAnimationFrame(loop);
+}
+cx.imageSmoothingEnabled = false;
+requestAnimationFrame(loop);
+}
+</script>
+</body>
+</html>

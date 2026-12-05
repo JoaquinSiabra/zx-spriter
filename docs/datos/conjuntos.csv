@@ -1,0 +1,16 @@
+juego,conjunto,tipo,elementos,tamano,formato,mascara,inicio_hex,fin_hex,inicio,fin,bytes
+Monty on the Run,Banco de sprites,Sprites,288,16x16,por columnas,no,0x6000,0x83FF,24576,33791,9216
+Monty on the Run,Tiles de habitación,Tiles,119,8x8,por filas,no,0xDC00,0xDFB7,56320,57271,952
+Monty on the Run,Fuente,Fuente,96,8x8,por filas,no,0xBAA8,0xBDA7,47784,48551,768
+Monty on the Run,Freedom Kit,Iconos,22,16x16,4 celdas 8x8,no,0x93D8,0x9697,37848,38551,704
+Monty on the Run,Animación de la intro,Animación,8,24x32,celdas 8x8,no,0x9E77,0xA176,40567,41334,768
+Monty on the Run,Glifo del marcador,Iconos,1,8x8,por filas,no,0xF4ED,0xF4F4,62701,62708,8
+Monty on the Run,Pantallas de carga,Pantalla de carga,2,256x192,SCREEN$ (cinta),no,,,,,13824
+Jack the Nipper,Banco de 16 px,Sprites,45,16x16 · 16x24,bloques [gráficos][máscaras],sí,0xE000,0xEC3F,57344,60479,3136
+Jack the Nipper,Banco de 24 px,Sprites,26,24x24 · 24x32 · 24x40,bloques [gráficos][máscaras],mixta,0xEC40,0xFEE7,60480,65255,4776
+Jack the Nipper,Tiles de habitación,Tiles,256,8x8,por filas,no,0x7500,0x7CFF,29952,31999,2048
+Jack the Nipper,Pantalla de carga,Pantalla de carga,1,256x192,SCREEN$ en RAM,no,0x4000,0x5AFF,16384,23295,6912
+Green Beret,Sprites (tabla en 0xA080),Sprites,27,32x24 · 32x16 · 32x8 · 32x6 · 32x3,"4 desplazamientos, filas en zigzag",mixta,0x8800,0xFDA1,34816,64929,14112
+Green Beret,Tiles del decorado,Tiles,256,8x8,por filas,no,0x7048,0x7847,28744,30791,2048
+Green Beret,Fuente e iconos,Fuente,96,8x8,por filas,no,0x7D00,0x7FFF,32000,32767,768
+Green Beret,Pantalla de carga,Pantalla de carga,1,256x192,SCREEN$ en RAM,no,0x4000,0x5AFF,16384,23295,6912
