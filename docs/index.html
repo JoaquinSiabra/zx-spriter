@@ -57,6 +57,8 @@ section{padding:96px 0}
 .steps p:last-child,.cards p:last-child{margin:0;color:var(--muted)}
 .fig{margin:48px 0 0;border:1px solid var(--line);background:var(--surface);padding:24px;overflow-x:auto}
 .fig svg{display:block;width:100%;min-width:680px;height:auto}
+.fig.board svg{min-width:1000px}
+.fig figcaption a{white-space:nowrap}
 .fig figcaption{margin-top:12px;font-size:14px;color:var(--subtle)}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:24px;margin-top:48px}
 .cards>div{border:1px solid var(--line-strong);background:var(--ground);padding:28px;min-width:0}
@@ -86,7 +88,7 @@ footer p{margin:0}
 <body>
 <header class="top"><div class="wrap"><nav aria-label="Principal">
 <a class="logo" href="#inicio">zx-spriter</a>
-<div class="links"><a href="#metodo">Método</a><a href="#formatos">Formatos</a><a href="#datos">Datos</a><a href="#plumin">Plumín</a><a href="#instalar">Instalación</a><a class="btn p" href="https://github.com/JoaquinSiabra/zx-spriter">GitHub</a></div>
+<div class="links"><a href="#metodo">Método</a><a href="#formatos">Formatos</a><a href="#datos">Datos</a><a href="#plumin">Plumín</a><a href="#como">Cómo se hizo</a><a href="#instalar">Instalación</a><a class="btn p" href="https://github.com/JoaquinSiabra/zx-spriter">GitHub</a></div>
 </nav></div></header>
 
 <main id="inicio">
@@ -146,6 +148,222 @@ footer p{margin:0}
 <p class="eyebrow">PLUMIN</p>
 <h2>Y con lo aprendido, un juego propio.</h2>
 <div class="game"><p>Plumín es un plataformas de 8 bits en 256×192 con sprites, niveles y sonidos originales: un pajarillo recoge semillas, esquiva avispas y vuelve al nido. Se juega con teclado o tocando la pantalla.</p><a class="btn p" href="plumin/">Jugar a Plumín</a></div>
+</div></section>
+
+<section id="como"><div class="wrap">
+<p class="eyebrow">COMO SE HIZO</p>
+<h2>Con Claude, y con una skill para hacer más juegos.</h2>
+<p class="sub">El extractor, sus pruebas, esta página y Plumín salieron de conversaciones con Claude. Lo aprendido quedó en una skill, juegos-retro-8bit, que lleva de la petición al juego entregado.</p>
+<figure class="fig board"><svg viewBox="-24 -230 1660 814" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Estructura de la skill juegos-retro-8bit">
+<defs><marker id="m-e3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8A8A90"/></marker></defs>
+<rect x="-24" y="-230" width="1660" height="814" fill="#111114"/>
+<rect x="208" y="-150" width="1144" height="112" fill="#0B0B0C" stroke="#26262A" stroke-width="1"/>
+<text x="220" y="-158" font-family="Inter,system-ui,sans-serif" font-size="13" fill="#8A8A90">Fuera de la skill: otras skills y herramientas</text>
+<rect x="208" y="210" width="912" height="264" fill="#0B0B0C" stroke="#26262A" stroke-width="1"/>
+<text x="220" y="202" font-family="Inter,system-ui,sans-serif" font-size="13" fill="#8A8A90">Dentro de la skill: scripts/ y assets/</text>
+<path d="M342.0 -62V-27.0H316.0V8" fill="none" stroke="#8A8A90" stroke-width="1.4" stroke-dasharray="6 5" marker-end="url(#m-e3)"/>
+<path d="M1012.0 -47V8" fill="none" stroke="#8A8A90" stroke-width="1.4" marker-end="url(#m-e3)"/>
+<path d="M1328 -94.0H1392" fill="none" stroke="#8A8A90" stroke-width="1.4" marker-end="url(#m-e3)"/>
+<path d="M316.0 234V118" fill="none" stroke="#8A8A90" stroke-width="1.4" marker-end="url(#m-e3)"/>
+<path d="M780.0 234V118" fill="none" stroke="#8A8A90" stroke-width="1.4" marker-end="url(#m-e3)"/>
+<path d="M1012.0 234V118" fill="none" stroke="#8A8A90" stroke-width="1.4" marker-end="url(#m-e3)"/>
+<path d="M1328 63.0H1360.0V-94.0H1392" fill="none" stroke="#8A8A90" stroke-width="1.4" marker-end="url(#m-e3)"/>
+<path d="M1328 63.0H1360.0V-10.0H1392" fill="none" stroke="#8A8A90" stroke-width="1.4" marker-end="url(#m-e3)"/>
+<path d="M1328 63.0H1360.0V70.0H1392" fill="none" stroke="#8A8A90" stroke-width="1.4" marker-end="url(#m-e3)"/>
+<path d="M1328 63.0H1360.0V150.0H1392" fill="none" stroke="#8A8A90" stroke-width="1.4" marker-end="url(#m-e3)"/>
+<path d="M1328 63.0H1360.0V230.0H1392" fill="none" stroke="#8A8A90" stroke-width="1.4" marker-end="url(#m-e3)"/>
+<path d="M168 63.0H232" fill="none" stroke="#8A8A90" stroke-width="1.4" marker-end="url(#m-e3)"/>
+<path d="M400 63.0H464" fill="none" stroke="#8A8A90" stroke-width="1.4" marker-end="url(#m-e3)"/>
+<path d="M632 63.0H696" fill="none" stroke="#8A8A90" stroke-width="1.4" marker-end="url(#m-e3)"/>
+<path d="M864 63.0H928" fill="none" stroke="#8A8A90" stroke-width="1.4" marker-end="url(#m-e3)"/>
+<path d="M1096 63.0H1160" fill="none" stroke="#8A8A90" stroke-width="1.4" marker-end="url(#m-e3)"/>
+<rect x="232" y="-126" width="220" height="64" rx="0" fill="#D7D700" fill-opacity="0.12" stroke="#D7D700" stroke-width="1.5"/>
+<text x="342.0" y="-98.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">extraer-sprites-spectrum</text>
+<text x="342.0" y="-79.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">solo como referencia</text>
+<rect x="928" y="-126" width="168" height="79" rx="0" fill="#D7D700" fill-opacity="0.12" stroke="#D7D700" stroke-width="1.5"/>
+<text x="1012.0" y="-90.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">artifact-emulator</text>
+<text x="1012.0" y="-71.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">visor real de artefactos</text>
+<rect x="1160" y="-126" width="168" height="64" rx="0" fill="#D7D700" fill-opacity="0.12" stroke="#D7D700" stroke-width="1.5"/>
+<text x="1244.0" y="-98.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">Claude in Chrome</text>
+<text x="1244.0" y="-79.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">GitHub con tu sesión</text>
+<rect x="0" y="8" width="168" height="110" rx="0" fill="#00D7D7" fill-opacity="0.14" stroke="#00D7D7" stroke-width="2"/>
+<text x="84.0" y="42.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">0 · Decisiones</text>
+<text x="84.0" y="61.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">Spectrum o estética</text>
+<text x="84.0" y="78.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">resolución y escala</text>
+<text x="84.0" y="95.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">Canvas o Phaser</text>
+<rect x="232" y="8" width="168" height="110" rx="0" fill="#00D7D7" fill-opacity="0.14" stroke="#00D7D7" stroke-width="2"/>
+<text x="316.0" y="42.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">1 · Gráficos</text>
+<text x="316.0" y="61.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">sprites como texto</text>
+<text x="316.0" y="78.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">color Spectrum</text>
+<text x="316.0" y="95.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">sin personajes ajenos</text>
+<rect x="464" y="8" width="168" height="110" rx="0" fill="#00D7D7" fill-opacity="0.14" stroke="#00D7D7" stroke-width="2"/>
+<text x="548.0" y="42.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">2 · Niveles</text>
+<text x="548.0" y="61.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">3×3 zonas, cruzar ≥6</text>
+<text x="548.0" y="78.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">alcance con v²/2g</text>
+<text x="548.0" y="95.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">enemigos esquivables</text>
+<rect x="696" y="8" width="168" height="110" rx="0" fill="#00D7D7" fill-opacity="0.14" stroke="#00D7D7" stroke-width="2"/>
+<text x="780.0" y="42.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">3 · Motor</text>
+<text x="780.0" y="61.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">paso fijo a 50 Hz</text>
+<text x="780.0" y="78.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">plataformas 1 sentido</text>
+<text x="780.0" y="95.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">beeper · táctil</text>
+<rect x="928" y="8" width="168" height="110" rx="0" fill="#00D7D7" fill-opacity="0.14" stroke="#00D7D7" stroke-width="2"/>
+<text x="1012.0" y="59.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">4 · Pruebas</text>
+<text x="1012.0" y="78.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">siempre, antes de entregar</text>
+<rect x="1160" y="8" width="168" height="110" rx="0" fill="#00D7D7" fill-opacity="0.14" stroke="#00D7D7" stroke-width="2"/>
+<text x="1244.0" y="59.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">5 · Entrega</text>
+<text x="1244.0" y="78.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">una de cinco salidas</text>
+<rect x="232" y="234" width="168" height="56" rx="0" fill="none" fill-opacity="1" stroke="#3A3A40" stroke-width="1.25"/>
+<text x="316.0" y="258.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">sprites_texto.py</text>
+<text x="316.0" y="277.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">texto → PNG + JSON</text>
+<rect x="232" y="314" width="168" height="56" rx="0" fill="none" fill-opacity="1" stroke="#3A3A40" stroke-width="1.25"/>
+<text x="316.0" y="338.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">detectar_celdas.py</text>
+<text x="316.0" y="357.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">analiza tus hojas</text>
+<rect x="232" y="394" width="168" height="56" rx="0" fill="none" fill-opacity="1" stroke="#3A3A40" stroke-width="1.25"/>
+<text x="316.0" y="418.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">ejemplo_sprites.py</text>
+<text x="316.0" y="437.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">el pájaro en texto</text>
+<rect x="696" y="234" width="168" height="100" rx="0" fill="none" fill-opacity="1" stroke="#3A3A40" stroke-width="1.25"/>
+<text x="780.0" y="271.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">plantilla Plumín</text>
+<text x="780.0" y="290.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">juego Canvas completo</text>
+<text x="780.0" y="307.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">en un solo HTML</text>
+<rect x="928" y="234" width="168" height="56" rx="0" fill="none" fill-opacity="1" stroke="#3A3A40" stroke-width="1.25"/>
+<text x="1012.0" y="258.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">smoke_canvas.js</text>
+<text x="1012.0" y="277.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">Canvas sin navegador</text>
+<rect x="928" y="314" width="168" height="64" rx="0" fill="none" fill-opacity="1" stroke="#3A3A40" stroke-width="1.25"/>
+<text x="1012.0" y="342.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">prueba_phaser.py</text>
+<text x="1012.0" y="361.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">Playwright + SwiftShader</text>
+<rect x="928" y="394" width="168" height="64" rx="0" fill="none" fill-opacity="1" stroke="#3A3A40" stroke-width="1.25"/>
+<text x="1012.0" y="422.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">servidor.py</text>
+<text x="1012.0" y="441.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">sin caché; lo usa la prueba</text>
+<rect x="1392" y="-126" width="220" height="64" rx="0" fill="#00D700" fill-opacity="0.12" stroke="#00D700" stroke-width="1.5"/>
+<text x="1502.0" y="-98.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">Repo GitHub</text>
+<text x="1502.0" y="-79.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">noreply + Co-Authored-By</text>
+<rect x="1392" y="-38" width="220" height="56" rx="0" fill="#00D700" fill-opacity="0.12" stroke="#00D700" stroke-width="1.5"/>
+<text x="1502.0" y="-14.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">Artefacto Canvas</text>
+<text x="1502.0" y="5.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">un solo HTML</text>
+<rect x="1392" y="42" width="220" height="56" rx="0" fill="#00D700" fill-opacity="0.12" stroke="#00D700" stroke-width="1.5"/>
+<text x="1502.0" y="66.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">Artefacto Phaser</text>
+<text x="1502.0" y="85.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">publicado desde ficheros</text>
+<rect x="1392" y="122" width="220" height="56" rx="0" fill="#00D700" fill-opacity="0.12" stroke="#00D700" stroke-width="1.5"/>
+<text x="1502.0" y="146.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">Carpeta del proyecto</text>
+<text x="1502.0" y="165.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">servidor.py + jugar.bat</text>
+<rect x="1392" y="202" width="220" height="56" rx="0" fill="#00D700" fill-opacity="0.12" stroke="#00D700" stroke-width="1.5"/>
+<text x="1502.0" y="226.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">HTML autónomo</text>
+<text x="1502.0" y="245.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">base64 · itch.io</text>
+<text x="1392" y="-170.0" font-family="Inter,system-ui,sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">Salidas</text>
+<text x="0" y="163.0" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="400" fill="#B5B5B8">Las tres se preguntan en</text>
+<text x="0" y="181.2" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="400" fill="#B5B5B8">un solo mensaje; sin</text>
+<text x="0" y="199.4" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="400" fill="#B5B5B8">respuesta, se decide y se</text>
+<text x="0" y="217.6" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="400" fill="#B5B5B8">dice.</text>
+<text x="208" y="514.5" font-family="Inter,system-ui,sans-serif" font-size="14.5" font-weight="400" fill="#B5B5B8">Bucle de corrección: un fallo en Pruebas, o algo que comentas al jugar, se convierte en un caso de prueba y vuelve a</text>
+<text x="208" y="534.8" font-family="Inter,system-ui,sans-serif" font-size="14.5" font-weight="400" fill="#B5B5B8">Niveles. La flecha discontinua marca lo que solo se usa como referencia.</text>
+</svg><figcaption>Seis fases (en azul) llevan de la petición al juego entregado. Bajo cada fase, los ficheros de la skill que usa; encima, las skills y herramientas externas; a la derecha, las cinco formas de entregar. <a href="diagramas/skill.svg">Abrir a tamaño completo</a></figcaption></figure>
+<h3 style="font-size:24px;margin-top:64px">Cómo se organiza un juego por dentro</h3>
+<p class="sub">Lo mismo, montado de dos formas. En Canvas todo es un único script escrito a mano: datos, bucle de paso fijo y máquina de estados. En Phaser el motor pone la física, las escenas y la carga de ficheros, y el juego se reparte en escenas, niveles y recursos generados desde texto. En azul, el corazón de cada uno.</p>
+<figure class="fig board"><svg viewBox="-24 812 1756 778" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Organización interna de un juego en Canvas y en Phaser">
+<defs><marker id="m-e47" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8A8A90"/></marker></defs>
+<rect x="-24" y="812" width="1756" height="778" fill="#111114"/>
+<rect x="0" y="852" width="792" height="714" fill="#0B0B0C" stroke="#26262A" stroke-width="1"/>
+<text x="12" y="844" font-family="Inter,system-ui,sans-serif" font-size="13" fill="#8A8A90">Canvas (Plumín): un index.html, un solo &lt;script&gt;</text>
+<rect x="856" y="852" width="852" height="714" fill="#0B0B0C" stroke="#26262A" stroke-width="1"/>
+<text x="868" y="844" font-family="Inter,system-ui,sans-serif" font-size="13" fill="#8A8A90">Phaser 3 (juego de plataformas): carpeta con escenas, niveles y recursos</text>
+<path d="M124.0 1000V1064" fill="none" stroke="#8A8A90" stroke-width="1.4" marker-end="url(#m-e47)"/>
+<path d="M124.0 1166V1230" fill="none" stroke="#8A8A90" stroke-width="1.4" marker-end="url(#m-e47)"/>
+<path d="M224 1303.0H296" fill="none" stroke="#8A8A90" stroke-width="1.4" marker-end="url(#m-e47)"/>
+<path d="M396.0 1166V1230" fill="none" stroke="#8A8A90" stroke-width="1.4" marker-end="url(#m-e47)"/>
+<path d="M496 1115.0H568" fill="none" stroke="#8A8A90" stroke-width="1.4" marker-end="url(#m-e47)"/>
+<path d="M496 1303.0H568" fill="none" stroke="#8A8A90" stroke-width="1.4" marker-end="url(#m-e47)"/>
+<path d="M396.0 1440V1376" fill="none" stroke="#8A8A90" stroke-width="1.4" marker-end="url(#m-e47)"/>
+<path d="M990.0 978V1064" fill="none" stroke="#8A8A90" stroke-width="1.4" marker-end="url(#m-e47)"/>
+<path d="M1100 1115.0H1172" fill="none" stroke="#8A8A90" stroke-width="1.4" marker-end="url(#m-e47)"/>
+<path d="M1282.0 978V1064" fill="none" stroke="#8A8A90" stroke-width="1.4" marker-end="url(#m-e47)"/>
+<path d="M1282.0 1166V1230" fill="none" stroke="#8A8A90" stroke-width="1.4" marker-end="url(#m-e47)"/>
+<path d="M1100 1303.0H1172" fill="none" stroke="#8A8A90" stroke-width="1.4" marker-end="url(#m-e47)"/>
+<path d="M1464 1303.0H1392" fill="none" stroke="#8A8A90" stroke-width="1.4" marker-end="url(#m-e47)"/>
+<path d="M1282.0 1440V1376" fill="none" stroke="#8A8A90" stroke-width="1.4" marker-end="url(#m-e47)"/>
+<path d="M1100 1491.0H1172" fill="none" stroke="#8A8A90" stroke-width="1.4" marker-end="url(#m-e47)"/>
+<rect x="24" y="876" width="200" height="124" rx="0" fill="none" fill-opacity="1" stroke="#3A3A40" stroke-width="1.25"/>
+<text x="124.0" y="917.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">Datos en el código</text>
+<text x="124.0" y="936.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">sprites: filas de texto</text>
+<text x="124.0" y="953.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">tiles en bytes</text>
+<text x="124.0" y="970.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">niveles en listas LV[]</text>
+<rect x="24" y="1064" width="200" height="102" rx="0" fill="none" fill-opacity="1" stroke="#3A3A40" stroke-width="1.25"/>
+<text x="124.0" y="1102.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">mk() · flip() · tile()</text>
+<text x="124.0" y="1121.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">sprites a canvas</text>
+<text x="124.0" y="1138.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">en caché</text>
+<rect x="296" y="1064" width="200" height="102" rx="0" fill="none" fill-opacity="1" stroke="#3A3A40" stroke-width="1.25"/>
+<text x="396.0" y="1102.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">Bucle a 50 Hz</text>
+<text x="396.0" y="1121.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">requestAnimationFrame</text>
+<text x="396.0" y="1138.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">step() ×N → render()</text>
+<rect x="568" y="1064" width="200" height="102" rx="0" fill="none" fill-opacity="1" stroke="#3A3A40" stroke-width="1.25"/>
+<text x="668.0" y="1102.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">render()</text>
+<text x="668.0" y="1121.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">capa + sprites + HUD</text>
+<text x="668.0" y="1138.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">borde DOM · estado</text>
+<rect x="24" y="1230" width="200" height="146" rx="0" fill="none" fill-opacity="1" stroke="#3A3A40" stroke-width="1.25"/>
+<text x="124.0" y="1282.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">load(nivel)</text>
+<text x="124.0" y="1301.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">rejilla 22×32</text>
+<text x="124.0" y="1318.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">capa estática pintada</text>
+<text x="124.0" y="1335.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">semillas, nido, enemigos</text>
+<rect x="296" y="1230" width="200" height="146" rx="0" fill="#00D7D7" fill-opacity="0.14" stroke="#00D7D7" stroke-width="2"/>
+<text x="396.0" y="1273.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">step()</text>
+<text x="396.0" y="1292.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">estados: title, msg,</text>
+<text x="396.0" y="1309.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">play, pause, dead, over</text>
+<text x="396.0" y="1326.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">física y colisiones</text>
+<text x="396.0" y="1343.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">guarda el récord</text>
+<rect x="568" y="1230" width="200" height="146" rx="0" fill="none" fill-opacity="1" stroke="#3A3A40" stroke-width="1.25"/>
+<text x="668.0" y="1290.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">Sonido</text>
+<text x="668.0" y="1309.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">snd() → tone()</text>
+<text x="668.0" y="1326.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">WebAudio, onda cuadrada</text>
+<rect x="296" y="1440" width="200" height="102" rx="0" fill="none" fill-opacity="1" stroke="#3A3A40" stroke-width="1.25"/>
+<text x="396.0" y="1478.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">Entrada</text>
+<text x="396.0" y="1497.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">teclado → K + cola</text>
+<text x="396.0" y="1514.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">táctil · pausa sin foco</text>
+<rect x="880" y="876" width="220" height="102" rx="0" fill="none" fill-opacity="1" stroke="#3A3A40" stroke-width="1.25"/>
+<text x="990.0" y="914.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">assets/tools/*.py</text>
+<text x="990.0" y="933.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">sprites y tiles en texto</text>
+<text x="990.0" y="950.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">→ PNG</text>
+<rect x="1172" y="876" width="220" height="102" rx="0" fill="none" fill-opacity="1" stroke="#3A3A40" stroke-width="1.25"/>
+<text x="1282.0" y="914.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">index.html</text>
+<text x="1282.0" y="933.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">lib/phaser.min.js + fuente</text>
+<text x="1282.0" y="950.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">carga src/*.js</text>
+<rect x="880" y="1064" width="220" height="102" rx="0" fill="none" fill-opacity="1" stroke="#3A3A40" stroke-width="1.25"/>
+<text x="990.0" y="1102.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">assets/</text>
+<text x="990.0" y="1121.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">sprites/*.png</text>
+<text x="990.0" y="1138.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">sprites.json · tiles.png</text>
+<rect x="1172" y="1064" width="220" height="102" rx="0" fill="none" fill-opacity="1" stroke="#3A3A40" stroke-width="1.25"/>
+<text x="1282.0" y="1102.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">Escena Carga</text>
+<text x="1282.0" y="1121.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">preload de los assets</text>
+<text x="1282.0" y="1138.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">lee #N → qué pantalla</text>
+<rect x="880" y="1230" width="220" height="146" rx="0" fill="none" fill-opacity="1" stroke="#3A3A40" stroke-width="1.25"/>
+<text x="990.0" y="1282.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">src/nivelN.js</text>
+<text x="990.0" y="1301.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">mapas de texto, 40 col.</text>
+<text x="990.0" y="1318.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">capas fondo, juego, atrezo</text>
+<text x="990.0" y="1335.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">→ window.NIVELES</text>
+<rect x="1172" y="1230" width="220" height="146" rx="0" fill="#00D7D7" fill-opacity="0.14" stroke="#00D7D7" stroke-width="2"/>
+<text x="1282.0" y="1273.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">Escena &#x27;pantalla&#x27;</text>
+<text x="1282.0" y="1292.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">create: mapa → grupos</text>
+<text x="1282.0" y="1309.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">jugador, enemigos, colliders</text>
+<text x="1282.0" y="1326.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">update: entrada, mecánicas</text>
+<text x="1282.0" y="1343.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">constantes en MAYÚSCULAS</text>
+<rect x="1464" y="1230" width="220" height="146" rx="0" fill="none" fill-opacity="1" stroke="#3A3A40" stroke-width="1.25"/>
+<text x="1574.0" y="1282.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">Motor Phaser</text>
+<text x="1574.0" y="1301.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">física Arcade</text>
+<text x="1574.0" y="1318.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">animaciones</text>
+<text x="1574.0" y="1335.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">escalado entero, pixelArt</text>
+<rect x="880" y="1440" width="220" height="102" rx="0" fill="none" fill-opacity="1" stroke="#3A3A40" stroke-width="1.25"/>
+<text x="990.0" y="1478.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">servidor.py · jugar.bat</text>
+<text x="990.0" y="1497.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">sin caché; file:// bloquea</text>
+<text x="990.0" y="1514.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">las imágenes</text>
+<rect x="1172" y="1440" width="220" height="102" rx="0" fill="none" fill-opacity="1" stroke="#3A3A40" stroke-width="1.25"/>
+<text x="1282.0" y="1478.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">Pruebas Playwright</text>
+<text x="1282.0" y="1497.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">leen getScene(&#x27;pantalla&#x27;)</text>
+<text x="1282.0" y="1514.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="12.5" fill="#B5B5B8">teletransporte por casillas</text>
+<text x="296" y="894.5" font-family="Inter,system-ui,sans-serif" font-size="14.5" font-weight="400" fill="#B5B5B8">Todo vive en un único bloque { … } al final del HTML, sin</text>
+<text x="296" y="914.8" font-family="Inter,system-ui,sans-serif" font-size="14.5" font-weight="400" fill="#B5B5B8">librerías. El estado del juego son variables de ese bloque.</text>
+<text x="1464" y="893.0" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="400" fill="#B5B5B8">Phaser pone la física, las</text>
+<text x="1464" y="911.2" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="400" fill="#B5B5B8">escenas, las animaciones y el</text>
+<text x="1464" y="929.4" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="400" fill="#B5B5B8">escalado; el juego solo describe</text>
+<text x="1464" y="947.6" font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="400" fill="#B5B5B8">niveles y reglas.</text>
+</svg><figcaption>Plumín usa la primera forma. <a href="diagramas/organizacion.svg">Abrir a tamaño completo</a></figcaption></figure>
 </div></section>
 
 <section id="instalar"><div class="wrap duo">
