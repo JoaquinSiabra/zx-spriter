@@ -1,0 +1,2 @@
+skoolkit>=9.0
+pillow>=10

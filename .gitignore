@@ -1,0 +1,18 @@
+# cintas y snapshots: tienen copyright, no se suben
+tests/cintas/
+*.tzx
+*.tap
+*.zip
+*.z80
+*.sna
+*.szx
+# resultados de trabajo
+*_sprites/
+run/
+salida/
+out/
+*.pkl
+*.bin
+# python
+__pycache__/
+*.pyc
